@@ -55,7 +55,7 @@
 </header>
 <main class="w"><article class="doc">
 <h1>Privacy policy<br><s>LiveNode Camera</s></h1>
-<p class="upd">Last updated: 11 November 2026. This policy covers the LiveNode Camera app for iPhone. For the website, your account and LiveNode Cloud, the <a href="privacy.html">general privacy policy</a> applies.</p>
+<p class="upd">Last updated: 24 December 2026. This policy covers the LiveNode Camera app for iPhone. For the website, your account and LiveNode Cloud, the <a href="privacy.html">general privacy policy</a> applies.</p>
 
 <h2>1. Who we are</h2>
 <p>LiveNode Camera is an app by <b>Production Management S.r.l.</b> (Piemme). For any privacy question write to contact@livenode-software.com.</p>
@@ -64,13 +64,15 @@
 <p>The app turns your iPhone into a video camera for LiveNode, the Mac app used to produce live video. You connect by scanning the QR code shown on the Mac. The app sends <b>video only</b>: it does not capture or send audio.</p>
 
 <h2>3. Video</h2>
-<p>Video travels directly from the phone to the Mac you paired, over an encrypted connection (WebRTC, DTLS-SRTP). It does not pass through our servers, is not recorded or stored by the app and is not shared with third parties. If a direct connection is not possible, the app may use a relay server (TURN) that forwards already-encrypted data without being able to read it.</p>
+<p>Video travels directly from the phone to the Mac you paired, over an encrypted connection (WebRTC, DTLS-SRTP). It does not pass through our servers, is not recorded or stored by the app and is not shared with third parties. The app does not currently use a relay server (TURN): if a direct connection is not possible, no video is sent.</p>
 
 <h2>4. Connection messages</h2>
-<p>To let the phone and the Mac find each other, they exchange short technical messages through a real-time messaging service (Supabase). They contain: the random QR code, a random phone identifier, the phone and Mac names, the network information needed to connect (such as IP addresses) and the phone status (battery level, temperature, video quality). They contain no video. We do not keep them; the service provider may log technical connection data for operation and security under its own policy. To discover its public network address the app contacts Google STUN servers.</p>
+<p>To let the phone and the Mac find each other, they exchange short technical messages through a real-time messaging service (Supabase). They contain: the random QR code, a random phone identifier, the phone and Mac names, the network information needed to connect (such as IP addresses) and the phone status (battery level, temperature, video quality). They contain no video. The app uses the service only to pass them between the two devices and does not save them in a database.</p>
+<p>The app connects to this service when you pair a Mac and, while a Mac is paired, each time you open the app. Supabase provides the service for us as our hosting provider and data processor. Its servers record technical access logs, which include the IP address of the connecting device and its user agent (technical details such as the app and system version). These logs are kept for a short time, currently about one day. We use them only to run and secure the service, never to identify you, build a profile, track you or show ads.</p>
+<p>To connect to the Mac, the app also contacts Google STUN servers to discover your phone's public network address. Google therefore receives your IP address and handles it under the <a href="https://policies.google.com/privacy" target="_blank" rel="noreferrer">Google Privacy Policy</a>.</p>
 
 <h2>5. Data stored on the phone</h2>
-<p>The app stores on the phone only the pairing code, a random identifier and the Mac name, so it can reconnect without scanning again. Tap <b>Disconnect</b> to delete them.</p>
+<p>The app stores on the phone the pairing code and the Mac name, so it can reconnect without scanning again, a random identifier for the phone, and the fact that you accepted the privacy notice. Tap <b>Disconnect</b> to delete the pairing code and the Mac name. The random identifier and your acceptance stay on the phone until you delete the app.</p>
 
 <h2>6. Permissions</h2>
 <ul>
@@ -86,7 +88,7 @@
 <p>The app is not directed at children.</p>
 
 <h2>9. Your rights</h2>
-<p>Since we do not keep personal data that identifies you, there is no archive to access or delete. To exercise your GDPR rights (access, rectification, erasure, objection) write to contact@livenode-software.com.</p>
+<p>The only personal data processed on our behalf is in the messages and short-lived technical logs described in section 4. We rely on our legitimate interest in running and securing the service (Article 6(1)(f) GDPR) to process the logs. You have the right to request access, rectification, erasure or restriction, and to object. To exercise your GDPR rights or ask a question, write to contact@livenode-software.com. You can also lodge a complaint with your data protection authority, which in Italy is the Garante per la protezione dei dati personali.</p>
 
 <h2>10. Changes</h2>
 <p>If this policy changes, the new version will be available in the app and on this page, with the date at the top updated.</p>
